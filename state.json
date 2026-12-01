@@ -360,7 +360,10 @@
     "toeverything/AFFiNE": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, s…",
     "XiaoYouChR/Ghost-Downloader-3": "The only downloader you need. 下载器的集大成者。",
     "n8n-io/nod": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websit…",
-    "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas."
+    "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
+    "Jakeschincariol/instagram-agent-skill": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a capti…",
+    "Ebony-Vinyl/dsh-our-free-model": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugi…",
+    "yetone/magpie": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:…"
   },
   "last_daily": [
     "elementalsouls/Claude-BugHunter",
@@ -398,24 +401,24 @@
     "kajisho5/ffmpeg-skill"
   ],
   "last_monthly": [
-    "cloudflare/security-audit-skill",
-    "heygen-com/hyperframes",
     "Nutlope/hallmark",
-    "anthropics/knowledge-work-plugins",
-    "debpalash/VoiceStudio",
-    "pbakaus/impeccable",
-    "earthtojake/text-to-cad",
-    "NationalSecurityAgency/ghidra",
+    "cloudflare/security-audit-skill",
+    "milind-soni/OpenMausBot",
     "pingdotgg/t3code",
+    "anthropics/skills",
     "thedotmack/claude-mem",
-    "anthropics/claude-plugins-official",
-    "mksglu/context-mode",
-    "mvschwarz/openrig",
-    "cursor/plugins",
-    "Leonxlnx/taste-skill",
-    "flutter/flutter",
-    "android/skills",
-    "affaan-m/ECC",
-    "AgriciDaniel/claude-seo"
+    "Jakeschincariol/instagram-agent-skill",
+    "backnotprop/plannotator",
+    "Ebony-Vinyl/dsh-our-free-model",
+    "HKUDS/DeepTutor",
+    "yetone/magpie",
+    "pbakaus/impeccable",
+    "sherlock-project/sherlock",
+    "AgriciDaniel/claude-seo",
+    "google-labs-code/stitch-skills",
+    "heygen-com/hyperframes",
+    "elementalsouls/Claude-BugHunter",
+    "kajisho5/ffmpeg-skill",
+    "vercel-labs/agent-browser"
   ]
 }

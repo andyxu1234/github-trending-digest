@@ -363,7 +363,10 @@
     "obsidianmd/obsidian-skills": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
     "Jakeschincariol/instagram-agent-skill": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a capti…",
     "Ebony-Vinyl/dsh-our-free-model": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugi…",
-    "yetone/magpie": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:…"
+    "yetone/magpie": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent:…",
+    "anthropics/formal-math": "（暂无简介，可参考仓库 README）",
+    "VoltAgent/awesome-design-md": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agen…",
+    "yc-software/qm": "Multiplayer agent harness for teams"
   },
   "last_daily": [
     "elementalsouls/Claude-BugHunter",
@@ -384,21 +387,20 @@
     "zhouxiaoka/autoclip"
   ],
   "last_weekly": [
-    "backnotprop/plannotator",
-    "google-labs-code/stitch-skills",
-    "GoogleChrome/modern-web-guidance-src",
-    "n8n-io/nod",
-    "alibaba/open-code-review",
+    "anthropics/formal-math",
+    "p-e-w/heretic",
+    "elementalsouls/Claude-BugHunter",
+    "zhouxiaoka/autoclip",
     "mvanhorn/last30days-skill",
-    "ChromeDevTools/chrome-devtools-mcp",
-    "tradermonty/claude-trading-skills",
-    "ag-ui-protocol/ag-ui",
-    "meta/astryx",
-    "pookjw/HermesEnabler",
-    "we-promise/sure",
-    "obsidianmd/obsidian-skills",
-    "dream-num/univer",
-    "kajisho5/ffmpeg-skill"
+    "VoltAgent/awesome-design-md",
+    "cathrynlavery/diagram-design",
+    "HKUDS/CLI-Anything",
+    "obra/superpowers",
+    "google-labs-code/stitch-skills",
+    "stablyai/orca",
+    "toeverything/AFFiNE",
+    "yc-software/qm",
+    "cursor/plugins"
   ],
   "last_monthly": [
     "Nutlope/hallmark",

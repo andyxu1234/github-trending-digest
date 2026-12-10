@@ -395,22 +395,25 @@
     "PurpleDoubleD/locally-uncensored": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open s…",
     "langbot-app/LangBot": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack /…",
     "ethanplusai/sellbird": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies…",
-    "XiaomingX/ai-money-maker-handbook": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for…"
+    "XiaomingX/ai-money-maker-handbook": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for…",
+    "forcedotcom/sf-skills": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible wi…",
+    "NousResearch/hermes-agent": "The agent that grows with you",
+    "zed-industries/gpui": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+    "MiniMax-AI/minimax-code": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints"
   },
   "last_daily": [
-    "ChromeDevTools/chrome-devtools-mcp",
-    "magnitudedev/magnitude",
-    "BitterSecurity/Decepticon",
-    "unslothai/unsloth",
-    "hindsightai/hindsight",
-    "ruvnet/ruflo",
-    "mksglu/context-mode",
-    "PurpleDoubleD/locally-uncensored",
     "langbot-app/LangBot",
-    "ethanplusai/sellbird",
-    "rancher/rancher",
+    "magnitudedev/magnitude",
+    "mksglu/context-mode",
+    "forcedotcom/sf-skills",
+    "NousResearch/hermes-agent",
+    "hindsightai/hindsight",
     "XiaomingX/ai-money-maker-handbook",
-    "elastic/elasticsearch"
+    "zed-industries/gpui",
+    "koala73/worldmonitor",
+    "MiniMax-AI/minimax-code",
+    "elastic/elasticsearch",
+    "PurpleDoubleD/locally-uncensored"
   ],
   "last_weekly": [
     "anthropics/formal-math",

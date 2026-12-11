@@ -403,7 +403,8 @@
     "KKKKhazix/khazix-skills": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude…",
     "MervinPraison/PraisonAI": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agen…",
     "weave-os/router": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoin…",
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2": "（暂无简介，可参考仓库 README）"
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2": "（暂无简介，可参考仓库 README）",
+    "dmtrKovalenko/fframes": "programmatic video rendering framework that is actually fast"
   },
   "last_daily": [
     "mksglu/context-mode",
@@ -423,20 +424,24 @@
     "xtool-org/xtool"
   ],
   "last_weekly": [
-    "anthropics/formal-math",
-    "p-e-w/heretic",
-    "elementalsouls/Claude-BugHunter",
-    "zhouxiaoka/autoclip",
-    "mvanhorn/last30days-skill",
+    "magnitudedev/magnitude",
+    "jesdga95/basalt",
+    "thesysdev/openui",
+    "Niko1221/Strata",
+    "andrewyng/openworker",
     "VoltAgent/awesome-design-md",
-    "cathrynlavery/diagram-design",
-    "HKUDS/CLI-Anything",
-    "obra/superpowers",
-    "google-labs-code/stitch-skills",
+    "BitterSecurity/Decepticon",
+    "jundot/omlx",
+    "Infisical/infisical",
+    "langbot-app/LangBot",
+    "ArnasDon/wacrm",
     "stablyai/orca",
-    "toeverything/AFFiNE",
-    "yc-software/qm",
-    "cursor/plugins"
+    "bitcoin/bitcoin",
+    "jackwener/OpenCLI",
+    "unslothai/unsloth",
+    "ethanplusai/sellbird",
+    "dmtrKovalenko/fframes",
+    "figma/mcp-server-guide"
   ],
   "last_monthly": [
     "Nutlope/hallmark",

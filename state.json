@@ -404,24 +404,23 @@
     "MervinPraison/PraisonAI": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agen…",
     "weave-os/router": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoin…",
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": "（暂无简介，可参考仓库 README）",
-    "dmtrKovalenko/fframes": "programmatic video rendering framework that is actually fast"
+    "dmtrKovalenko/fframes": "programmatic video rendering framework that is actually fast",
+    "BaaRai/ARTEX": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin…",
+    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a…"
   },
   "last_daily": [
     "mksglu/context-mode",
-    "cloudflare/security-audit-skill",
+    "zed-industries/gpui",
     "langbot-app/LangBot",
+    "BaaRai/ARTEX",
+    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+    "cloudflare/security-audit-skill",
     "koala73/worldmonitor",
-    "KKKKhazix/khazix-skills",
-    "hindsightai/hindsight",
-    "forcedotcom/sf-skills",
-    "MiniMax-AI/minimax-code",
-    "MervinPraison/PraisonAI",
+    "CopilotKit/OpenBot",
+    "NousResearch/hermes-agent",
     "DietrichGebert/ponytail",
     "weave-os/router",
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "XiaomingX/ai-money-maker-handbook",
-    "zed-industries/gpui",
-    "xtool-org/xtool"
+    "twobirdsfly/Hentai-Park"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

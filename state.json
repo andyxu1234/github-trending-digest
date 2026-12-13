@@ -406,21 +406,25 @@
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": "（暂无简介，可参考仓库 README）",
     "dmtrKovalenko/fframes": "programmatic video rendering framework that is actually fast",
     "BaaRai/ARTEX": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community contin…",
-    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a…"
+    "twobirdsfly/Hentai-Park": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a…",
+    "KeygraphHQ/shannon": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e…",
+    "AlexsJones/llmfit": "Hundreds of models & providers. One command to find what runs on your hardware.",
+    "antoniaci/blackbird": "An OSINT tool to search for accounts by username and email in social networks.",
+    "abhinavxd/libredesk": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatw…"
   },
   "last_daily": [
     "mksglu/context-mode",
-    "zed-industries/gpui",
-    "langbot-app/LangBot",
-    "BaaRai/ARTEX",
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-    "cloudflare/security-audit-skill",
-    "koala73/worldmonitor",
-    "CopilotKit/OpenBot",
-    "NousResearch/hermes-agent",
     "DietrichGebert/ponytail",
-    "weave-os/router",
-    "twobirdsfly/Hentai-Park"
+    "cloudflare/security-audit-skill",
+    "twobirdsfly/Hentai-Park",
+    "koala73/worldmonitor",
+    "KeygraphHQ/shannon",
+    "AlexsJones/llmfit",
+    "NousResearch/hermes-agent",
+    "shiyu-coder/Kronos",
+    "MervinPraison/PraisonAI",
+    "antoniaci/blackbird",
+    "abhinavxd/libredesk"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

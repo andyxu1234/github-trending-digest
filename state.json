@@ -410,21 +410,27 @@
     "KeygraphHQ/shannon": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and e…",
     "AlexsJones/llmfit": "Hundreds of models & providers. One command to find what runs on your hardware.",
     "antoniaci/blackbird": "An OSINT tool to search for accounts by username and email in social networks.",
-    "abhinavxd/libredesk": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatw…"
+    "abhinavxd/libredesk": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatw…",
+    "horizon-rust/horizon": "Minecraft 26.3 rewritten in Rust.",
+    "openai/skills": "Skills Catalog for Codex",
+    "qbittorrent/qBittorrent": "qBittorrent BitTorrent client",
+    "openai/openai-cookbook": "Examples and guides for using the OpenAI API",
+    "Genymobile/scrcpy": "Display and control your Android device"
   },
   "last_daily": [
+    "heygen-com/hyperframes",
     "mksglu/context-mode",
-    "DietrichGebert/ponytail",
-    "cloudflare/security-audit-skill",
+    "abhinavxd/libredesk",
+    "horizon-rust/horizon",
+    "openai/skills",
+    "Alishahryar1/free-claude-code",
     "twobirdsfly/Hentai-Park",
-    "koala73/worldmonitor",
-    "KeygraphHQ/shannon",
     "AlexsJones/llmfit",
+    "KeygraphHQ/shannon",
     "NousResearch/hermes-agent",
-    "shiyu-coder/Kronos",
-    "MervinPraison/PraisonAI",
-    "antoniaci/blackbird",
-    "abhinavxd/libredesk"
+    "qbittorrent/qBittorrent",
+    "openai/openai-cookbook",
+    "Genymobile/scrcpy"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

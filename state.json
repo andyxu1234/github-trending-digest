@@ -415,22 +415,21 @@
     "openai/skills": "Skills Catalog for Codex",
     "qbittorrent/qBittorrent": "qBittorrent BitTorrent client",
     "openai/openai-cookbook": "Examples and guides for using the OpenAI API",
-    "Genymobile/scrcpy": "Display and control your Android device"
+    "Genymobile/scrcpy": "Display and control your Android device",
+    "danieldaeschle/rusty-teams": "A fast, native Microsoft Teams chat client."
   },
   "last_daily": [
+    "BitterSecurity/Decepticon",
     "heygen-com/hyperframes",
-    "mksglu/context-mode",
-    "abhinavxd/libredesk",
-    "horizon-rust/horizon",
-    "openai/skills",
-    "Alishahryar1/free-claude-code",
-    "twobirdsfly/Hentai-Park",
-    "AlexsJones/llmfit",
-    "KeygraphHQ/shannon",
     "NousResearch/hermes-agent",
-    "qbittorrent/qBittorrent",
-    "openai/openai-cookbook",
-    "Genymobile/scrcpy"
+    "horizon-rust/horizon",
+    "twobirdsfly/Hentai-Park",
+    "obra/superpowers",
+    "mksglu/context-mode",
+    "shiyu-coder/Kronos",
+    "mattpocock/skills",
+    "danieldaeschle/rusty-teams",
+    "openai/plugins"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

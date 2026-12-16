@@ -416,20 +416,26 @@
     "qbittorrent/qBittorrent": "qBittorrent BitTorrent client",
     "openai/openai-cookbook": "Examples and guides for using the OpenAI API",
     "Genymobile/scrcpy": "Display and control your Android device",
-    "danieldaeschle/rusty-teams": "A fast, native Microsoft Teams chat client."
+    "danieldaeschle/rusty-teams": "A fast, native Microsoft Teams chat client.",
+    "shanraisshan/claude-code-best-practice": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "Zaneris/passenger": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own…",
+    "vllm-project/vllm-ascend": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "aquasecurity/trivy": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "gofiber/fiber": "⚡️ Express inspired web framework written in Go"
   },
   "last_daily": [
-    "BitterSecurity/Decepticon",
-    "heygen-com/hyperframes",
-    "NousResearch/hermes-agent",
-    "horizon-rust/horizon",
-    "twobirdsfly/Hentai-Park",
-    "obra/superpowers",
-    "mksglu/context-mode",
-    "shiyu-coder/Kronos",
-    "mattpocock/skills",
+    "openai/plugins",
     "danieldaeschle/rusty-teams",
-    "openai/plugins"
+    "heygen-com/hyperframes",
+    "shanraisshan/claude-code-best-practice",
+    "mattpocock/skills",
+    "BitterSecurity/Decepticon",
+    "Zaneris/passenger",
+    "horizon-rust/horizon",
+    "jamwithai/production-agentic-rag-course",
+    "vllm-project/vllm-ascend",
+    "aquasecurity/trivy",
+    "gofiber/fiber"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

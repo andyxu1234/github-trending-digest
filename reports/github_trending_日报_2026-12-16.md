@@ -1,69 +1,70 @@
 # GitHub Trending 日报 · 2026-12-16
 
-> 数据来源 [github.com/trending](https://github.com/trending) ｜ 抓取时间 2026-12-16T04:06:50.390816+08:00 ｜ 共 11 个上榜项目
+> 数据来源 [github.com/trending](https://github.com/trending) ｜ 抓取时间 2026-12-16T20:10:20.980143+08:00 ｜ 共 12 个上榜项目
 
 ## 概览
-- 本期上榜：**11** 个
+- 本期上榜：**12** 个
 - 本期新增：🆕 **6** 个（对比上一期同类型报告）
-- 本期退榜：**8** 个
+- 本期退榜：**5** 个
 
 ---
 
 ## 项目列表
 
-### 1. [Decepticon](https://github.com/BitterSecurity/Decepticon) · Python 🆕
-⭐ 15.6k（今日 +1,689）
-**简介**：Autonomous Hacking Agent for Red Team
+### 1. [plugins](https://github.com/openai/plugins) · JavaScript
+⭐ 9.5k（今日 +621）
+**简介**：OpenAI Plugins
 
-### 2. [hyperframes](https://github.com/heygen-com/hyperframes) · TypeScript
-⭐ 106.4k（今日 +3,188）
-**简介**：Write HTML. Render video. Built for agents.
-
-### 3. [hermes-agent](https://github.com/NousResearch/hermes-agent) · Python
-⭐ 272.9k（今日 +671）
-**简介**：The agent that grows with you
-
-### 4. [horizon](https://github.com/horizon-rust/horizon) · Rust
-⭐ 13.8k（今日 +1,215）
-**简介**：Minecraft 26.3 rewritten in Rust.
-
-### 5. [Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) · TypeScript
-⭐ 17.2k（今日 +2,655）
-**简介**：跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, a…
-
-### 6. [superpowers](https://github.com/obra/superpowers) · Shell 🆕
-⭐ 338.4k（今日 +589）
-**简介**：An agentic skills framework & software development methodology that works.
-
-### 7. [context-mode](https://github.com/mksglu/context-mode) · JavaScript
-⭐ 41.1k（今日 +970）
-**简介**：Context window optimization for AI coding agents. Sandboxes tool output (98% reduction), persists session memory, and en…
-
-### 8. [Kronos](https://github.com/shiyu-coder/Kronos) · Python 🆕
-⭐ 49.4k（今日 +109）
-**简介**：Kronos: A Foundation Model for the Language of Financial Markets
-
-### 9. [skills](https://github.com/mattpocock/skills) · Shell 🆕
-⭐ 348.1k（今日 +904）
-**简介**：一位资深工程师把自己 .agents 配置里真正在用的 AI 技能直接开源出来，面向「真干活的程序员」。
-
-### 10. [rusty-teams](https://github.com/danieldaeschle/rusty-teams) · Rust 🆕
-⭐ 1.7k（今日 +616）
+### 2. [rusty-teams](https://github.com/danieldaeschle/rusty-teams) · Rust
+⭐ 2.2k（今日 +830）
 **简介**：A fast, native Microsoft Teams chat client.
 
-### 11. [plugins](https://github.com/openai/plugins) · JavaScript 🆕
-⭐ 9.1k（今日 +232）
-**简介**：OpenAI Plugins
+### 3. [hyperframes](https://github.com/heygen-com/hyperframes) · TypeScript
+⭐ 107.8k（今日 +2,126）
+**简介**：Write HTML. Render video. Built for agents.
+
+### 4. [claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) · HTML 🆕
+⭐ 70.7k（今日 +160）
+**简介**：from vibe coding to agentic engineering - practice makes claude perfect
+
+### 5. [skills](https://github.com/mattpocock/skills) · Shell
+⭐ 349.0k（今日 +1,313）
+**简介**：一位资深工程师把自己 .agents 配置里真正在用的 AI 技能直接开源出来，面向「真干活的程序员」。
+
+### 6. [Decepticon](https://github.com/BitterSecurity/Decepticon) · Python
+⭐ 17.2k（今日 +2,615）
+**简介**：Autonomous Hacking Agent for Red Team
+
+### 7. [passenger](https://github.com/Zaneris/passenger) · C# 🆕
+⭐ 1.7k（今日 +521）
+**简介**：An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own…
+
+### 8. [horizon](https://github.com/horizon-rust/horizon) · Rust
+⭐ 14.5k（今日 +1,040）
+**简介**：Minecraft 26.3 rewritten in Rust.
+
+### 9. [production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) · Python 🆕
+⭐ 10.7k（今日 +170）
+**简介**：（暂无简介，可参考仓库 README）
+
+### 10. [vllm-ascend](https://github.com/vllm-project/vllm-ascend) · Python 🆕
+⭐ 3.3k（今日 +6）
+**简介**：Community maintained hardware plugin for vLLM on Huawei Ascend
+
+### 11. [trivy](https://github.com/aquasecurity/trivy) · Go 🆕
+⭐ 40.3k（今日 +48）
+**简介**：Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+
+### 12. [fiber](https://github.com/gofiber/fiber) · Go 🆕
+⭐ 40.5k（今日 +27）
+**简介**：⚡️ Express inspired web framework written in Go
 
 ---
 
 ## 退榜项目
 
-- abhinavxd/libredesk
-- openai/skills
-- Alishahryar1/free-claude-code
-- AlexsJones/llmfit
-- KeygraphHQ/shannon
-- qbittorrent/qBittorrent
-- openai/openai-cookbook
-- Genymobile/scrcpy
+- NousResearch/hermes-agent
+- twobirdsfly/Hentai-Park
+- obra/superpowers
+- mksglu/context-mode
+- shiyu-coder/Kronos

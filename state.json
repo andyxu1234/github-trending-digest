@@ -421,21 +421,22 @@
     "Zaneris/passenger": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own…",
     "vllm-project/vllm-ascend": "Community maintained hardware plugin for vLLM on Huawei Ascend",
     "aquasecurity/trivy": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-    "gofiber/fiber": "⚡️ Express inspired web framework written in Go"
+    "gofiber/fiber": "⚡️ Express inspired web framework written in Go",
+    "google-gemini/gemini-skills": "Skills for the Gemini API, SDK and model/agent interactions",
+    "commaai/openpilot": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported car…"
   },
   "last_daily": [
     "openai/plugins",
-    "danieldaeschle/rusty-teams",
-    "heygen-com/hyperframes",
-    "shanraisshan/claude-code-best-practice",
     "mattpocock/skills",
-    "BitterSecurity/Decepticon",
-    "Zaneris/passenger",
-    "horizon-rust/horizon",
-    "jamwithai/production-agentic-rag-course",
-    "vllm-project/vllm-ascend",
+    "shanraisshan/claude-code-best-practice",
+    "google-gemini/gemini-skills",
+    "danieldaeschle/rusty-teams",
+    "gofiber/fiber",
+    "commaai/openpilot",
     "aquasecurity/trivy",
-    "gofiber/fiber"
+    "Zaneris/passenger",
+    "BitterSecurity/Decepticon",
+    "obra/superpowers"
   ],
   "last_weekly": [
     "magnitudedev/magnitude",

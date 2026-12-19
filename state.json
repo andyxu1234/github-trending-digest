@@ -423,20 +423,26 @@
     "aquasecurity/trivy": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
     "gofiber/fiber": "⚡️ Express inspired web framework written in Go",
     "google-gemini/gemini-skills": "Skills for the Gemini API, SDK and model/agent interactions",
-    "commaai/openpilot": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported car…"
+    "commaai/openpilot": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported car…",
+    "Leonxlnx/cinetic": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "unitycatalog/unitycatalog": "Open, Multi-modal Catalog for Data & AI",
+    "fastrepl/anarlog": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to…",
+    "NVIDIA/physicsnemo": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-…"
   },
   "last_daily": [
-    "openai/plugins",
     "mattpocock/skills",
-    "shanraisshan/claude-code-best-practice",
+    "Leonxlnx/cinetic",
+    "openai/plugins",
+    "php/php-src",
     "google-gemini/gemini-skills",
-    "danieldaeschle/rusty-teams",
-    "gofiber/fiber",
     "commaai/openpilot",
+    "shanraisshan/claude-code-best-practice",
+    "obra/superpowers",
+    "unitycatalog/unitycatalog",
+    "fastrepl/anarlog",
     "aquasecurity/trivy",
-    "Zaneris/passenger",
-    "BitterSecurity/Decepticon",
-    "obra/superpowers"
+    "vllm-project/vllm-ascend",
+    "NVIDIA/physicsnemo"
   ],
   "last_weekly": [
     "BitterSecurity/Decepticon",

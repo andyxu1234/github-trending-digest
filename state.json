@@ -433,23 +433,24 @@
     "0x4m4/hexstrike-ai": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+…",
     "seemoo-lab/openhaystack": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
     "immich-app/immich": "High performance self-hosted photo and video management solution.",
-    "HKUDS/Vibe-Trading": "\"Vibe-Trading: Your Personal Trading Agent\""
+    "HKUDS/Vibe-Trading": "\"Vibe-Trading: Your Personal Trading Agent\"",
+    "google-research/harness2": "（暂无简介，可参考仓库 README）",
+    "openhackai/OpenHack": "The #1 Open Source Pentest Harness"
   },
   "last_daily": [
     "google/GNM",
-    "Leonxlnx/cinetic",
-    "sickn33/agentic-awesome-skills",
     "HiveForensics-AI/knolo-core",
-    "mattpocock/skills",
-    "commaai/openpilot",
-    "fastrepl/anarlog",
-    "NVIDIA/physicsnemo",
+    "Leonxlnx/cinetic",
+    "ag-ui-protocol/ag-ui",
+    "1jehuang/jcode",
     "antirez/ds4",
-    "0x4m4/hexstrike-ai",
-    "seemoo-lab/openhaystack",
+    "sickn33/agentic-awesome-skills",
+    "google-research/harness2",
+    "SnailSploit/Claude-Red",
+    "fastrepl/anarlog",
     "immich-app/immich",
-    "google-gemini/gemini-skills",
-    "HKUDS/Vibe-Trading"
+    "openhackai/OpenHack",
+    "debpalash/VoiceStudio"
   ],
   "last_weekly": [
     "BitterSecurity/Decepticon",

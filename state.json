@@ -464,7 +464,8 @@
     "f/prompts.chat": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-hos…",
     "anthropics/sandbox-runtime": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level,…",
     "pydantic/monty": "A secure Python sandbox, written in Rust, for code written by AI.",
-    "x119/OpenIHU": "Take control of your Volvo."
+    "x119/OpenIHU": "Take control of your Volvo.",
+    "Ray-lea/Argus": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit."
   },
   "last_daily": [
     "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -487,21 +488,21 @@
     "x119/OpenIHU"
   ],
   "last_weekly": [
-    "BitterSecurity/Decepticon",
-    "twobirdsfly/Hentai-Park",
-    "mksglu/context-mode",
-    "langbot-app/LangBot",
-    "magnitudedev/magnitude",
-    "koala73/worldmonitor",
-    "openai/plugins",
-    "MiniMax-AI/minimax-code",
-    "KKKKhazix/khazix-skills",
+    "Leonxlnx/cinetic",
+    "deepseek-ai/3FS",
+    "fastrepl/anarlog",
     "shanraisshan/claude-code-best-practice",
-    "NousResearch/hermes-agent",
-    "jesdga95/basalt",
-    "hindsightai/hindsight",
-    "forcedotcom/sf-skills",
-    "DietrichGebert/ponytail"
+    "kalil0321/reverse-api-engineer",
+    "google-gemini/gemini-skills",
+    "openai/plugins",
+    "Ray-lea/Argus",
+    "HKUDS/Vibe-Trading",
+    "sickn33/agentic-awesome-skills",
+    "0x4m4/hexstrike-ai",
+    "anomalyco/rune",
+    "commaai/openpilot",
+    "immich-app/immich",
+    "NVIDIA/garak"
   ],
   "last_monthly": [
     "Nutlope/hallmark",

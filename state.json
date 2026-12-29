@@ -480,22 +480,21 @@
     "yushui2022/Moltskin-Browser": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for A…",
     "HeyPuter/everything": "We're rebuilding and open-sourcing the world’s software from scratch.",
     "lusor-ai/lusor": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-    "NVIDIA/warp": "A Python framework for GPU-accelerated simulation, robotics, and machine learning."
+    "NVIDIA/warp": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "thisnick/agent-wechat": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端"
   },
   "last_daily": [
-    "Thysrael/Horizon",
     "0x0funky/agent-sprite-forge",
-    "Panniantong/Agent-Reach",
-    "sergebulaev/linkedin-skills",
-    "google/or-tools",
-    "opendatalab/MinerU",
-    "google-gemini/demolab",
-    "openai/whisper",
-    "yushui2022/Moltskin-Browser",
-    "HeyPuter/everything",
-    "agegr/pi-web",
+    "Thysrael/Horizon",
+    "thisnick/agent-wechat",
+    "BitterSecurity/Decepticon",
+    "NVIDIA/warp",
     "lusor-ai/lusor",
-    "NVIDIA/warp"
+    "google/or-tools",
+    "yushui2022/Moltskin-Browser",
+    "Panniantong/Agent-Reach",
+    "opendatalab/MinerU",
+    "sergebulaev/linkedin-skills"
   ],
   "last_weekly": [
     "Leonxlnx/cinetic",

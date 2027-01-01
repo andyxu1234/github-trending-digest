@@ -488,7 +488,8 @@
     "soxoj/maigret": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
     "hatchet-dev/hatchet": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
     "bytedance/deer-flow": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories…",
-    "OpenBMB/MiniCPM-o": "See, listen, and speak while thinking and acting."
+    "OpenBMB/MiniCPM-o": "See, listen, and speak while thinking and acting.",
+    "anhao/ai-pose-gallery-zh": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-v…"
   },
   "last_daily": [
     "0x0funky/agent-sprite-forge",
@@ -504,21 +505,20 @@
     "OpenBMB/MiniCPM-o"
   ],
   "last_weekly": [
-    "Leonxlnx/cinetic",
-    "deepseek-ai/3FS",
-    "fastrepl/anarlog",
-    "shanraisshan/claude-code-best-practice",
+    "Thysrael/Horizon",
+    "0x0funky/agent-sprite-forge",
     "kalil0321/reverse-api-engineer",
-    "google-gemini/gemini-skills",
-    "openai/plugins",
-    "Ray-lea/Argus",
-    "HKUDS/Vibe-Trading",
-    "sickn33/agentic-awesome-skills",
-    "0x4m4/hexstrike-ai",
-    "anomalyco/rune",
-    "commaai/openpilot",
-    "immich-app/immich",
-    "NVIDIA/garak"
+    "opendatalab/MinerU",
+    "Panniantong/Agent-Reach",
+    "BitterSecurity/Decepticon",
+    "nextlevelbuilder/ui-ux-pro-max-skill",
+    "anhao/ai-pose-gallery-zh",
+    "sergebulaev/linkedin-skills",
+    "shinyobjectz/raea",
+    "Gamer92000/echo-dot-assist",
+    "google/or-tools",
+    "ccch1mneyyy/dsh-Go",
+    "Leonxlnx/cinetic"
   ],
   "last_monthly": [
     "Nutlope/hallmark",
